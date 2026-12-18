@@ -133,7 +133,7 @@
       "title": "Hauts jets seuls",
       "description": "Indique si l’implantation concerne uniquement des arbres de haut jet",
       "type": "boolean",
-      "example": y,
+      "example": "y",
 	  "constraints": {
         "minimum": 0
       }
