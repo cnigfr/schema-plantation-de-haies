@@ -42,8 +42,8 @@
 > * effectivement réalisées,
 > * subventionnées sur fond publics ou non,
 > * dans le contexte agricole et autres,
-> * plantées au sens strict ou implanté en Régénération Naturelle Assistée,
-> * couvrant les haies au sens strict et les alignements d'arbres
+> * plantées au sens strict ou implanté par technique de Régénération Naturelle Assistée,
+> * couvrant les haies au sens strict et les alignements d'arbres ou parcelles implantées
 > * en France hexagonale et dans les DROMs
 >
 > Ce standard permet aussi la centralisation de données Plantations de haie à d’autres destinations que l'Observatoire de la Haie, par exemple sur un territoire donné.
@@ -73,7 +73,7 @@
 
 > Il n'existe pas de standard national ou international préalable à celui-ci sur les "Plantations de haies".
 > Le standard de données "Plantation de haies v1" est en phase de finalisation de réalisation avec le GT dédié.
-> Il sera en phase de "Validation" (appel à commentaires public) fin décembre 2026 - janvier 2027. Les modalités de participation seront précisées sur [la page CNIG du standard](https://cnig.gouv.fr/gt-haies-a30201.html).
+> Il est en phase de "Validation" (appel à commentaires public) fin décembre 2026 - janvier 2027. Les modalités de participation sont précisées sur [la page CNIG du standard](https://cnig.gouv.fr/gt-haies-a30201.html).
 
 > Le projet de standard "Plantation de haies", puis le standard une fois validé par le CNIG, évoluera en fonction des évolutions réglementaires et de l'expression des besoins de la communauté des utilisateurs. 
 > On note que le GT Haies pourra s'investir sur d'autres objets et problématiques de la Haie comme la Biomasse par exemple.
