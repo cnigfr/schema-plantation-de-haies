@@ -1,7 +1,7 @@
 {
   "$schema": "https://frictionlessdata.io/schemas/table-schema.json",
   "name": "plantation_de_haies",
-  "title": "Plantation de haies",
+  "title": "Plantation de haies - Travail en cours : sera finalisé suite à l'appel à commentaire",
   "description": "Le standard définit un format de données commun permettant de caractériser de manière homogène toute nouvelle implantation de haie.",
   "countryCode": "FR",
   "homepage": "https://cnig.gouv.fr/gt-haies-a30201.html",
@@ -20,9 +20,9 @@
       }
     },
     {
-      "name": "type_implantation",
-      "title": "Type d'implantation",
-      "description": "Indique le mode d’implantation du linéaire : plantation ou par régénération naturelle assistée.",
+      "name": "technique_implantation",
+      "title": "Technique d'implantation",
+      "description": "Indique le mode d’implantation du linéaire : mise en terre de plants ou utilisation de technique de régénération naturelle assistée.",
       "type": "string",
       "enum": [
         "PLA",
@@ -34,31 +34,15 @@
       }
     },
 	{
-      "name": "type_lineaire_cible",
-      "title": "Type de linéaire cible",
-      "description": "Indique le type de densité de linéaire ciblée et voulu à terme pour le linéaire planté.",
-      "type": "string",
-      "enum": [
-        "HAI",
-        "AAL",
-		"INC"
-      ],
-      "example": "HAI",
-      "constraints": {
-        "required": true
-      }
-    },
-	{
-      "name": "type_localisation_lineaire",
-      "title": "Type de localisation du linéaire",
+      "name": "logique_spatiale",
+      "title": "Logique spatiale",
       "description": "Indique la localisation du linéaire par rapport à la parcelle, parcelle dans le sens unité de production.",
       "type": "string",
       "enum": [
-        "BOR",
-        "PAR",
-		"INC"
+        "LIN",
+        "SUR"
       ],
-      "example": "BOR",
+      "example": "LIN",
       "constraints": {
         "required": true
       }
@@ -140,6 +124,16 @@
       "description": "Nombre de plants (arbre, arbuste) plantés au total.",
       "type": "integer",
       "example": 25,
+	  "constraints": {
+        "minimum": 0
+      }
+    },
+	  {
+      "name": "haut_jet_seul",
+      "title": "Hauts jets seuls",
+      "description": "Indique si l’implantation concerne uniquement des arbres de haut jet",
+      "type": "boolean",
+      "example": y,
 	  "constraints": {
         "minimum": 0
       }
